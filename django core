@@ -1,0 +1,10 @@
+1. Python Fundamentals — OOP, decorators, generators, async/await. Django is deeply OOP — you must understand how class composition, metaclasses, and descriptors work, because the ORM and CBVs use them heavily.
+2. Django Core & Architecture — The request/response lifecycle, URL routing, FBV vs CBV, middleware, signals, and settings management. Not just knowing how to use them — knowing why they work the way they do.
+3. ORM & Database — This is where most mid-level devs are weak. You must master QuerySet lazy evaluation, select_related vs prefetch_related, Q/F expressions, transactions, raw SQL, and writing optimized queries. The N+1 problem is the most common performance bug in Django apps.
+4. Django REST Framework — Serializers (including writable nested), ViewSets, custom permissions, authentication, filtering, pagination, and throttling. Plus API versioning and documentation with drf-spectacular.
+5. Authentication & Security — Custom User model, JWT, OAuth2, CSRF/XSS/SQL injection prevention, HTTPS configuration, and object-level permissions.
+6. Caching & Performance — Redis, Django cache framework (per-view, fragment, low-level), query optimization, Gunicorn worker tuning, and profiling tools.
+7. Celery & Background Tasks — Task setup, retries, chaining with canvas (group/chord/chain), Celery Beat for scheduling, and broker configuration (Redis/RabbitMQ). Task idempotency is crucial.
+8. Testing — pytest-django, mocking external services, testing permissions and file uploads, factory_boy for fixtures, and code quality tools like ruff, black, mypy, and pre-commit.
+9. Deployment & DevOps — Docker, Nginx + Gunicorn stack, CI/CD pipelines, AWS basics, media storage on S3, and monitoring with Sentry and structured logging.
+10. Advanced Topics — Admin customization, management commands, WebSockets with Channels, multi-tenancy patterns, and service layer architecture for keeping business logic out of views and models.
